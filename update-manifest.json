@@ -3,22 +3,22 @@
   "channel": "stable",
   "releases": {
     "lite": {
-      "version": "1.2.7",
-      "notes": "v1.2.7 の変更点\n・壁紙ダッシュボードの周りに四角い枠が見える問題を修正しました\n・「透明（背景なし）」と「背景の透明度」が壁紙に透けて効くようになりました\n・壁紙ダッシュボードが常時前面で邪魔にならないよう、既定を壁紙側（通常のウィンドウの下）にし、設定で「常時前面」も選べるようにしました\n・アップデート確認の接続を速くしました（配信サーバーの応答が遅い経路を避けます）\n・スライダーのデザインがWindowsでも反映されるよう修正しました",
-      "sha256": "41c932f0c052f658d35d70b0051bef6fbaf612f8619203e1530db9c0535f19af",
+      "version": "1.2.8",
+      "notes": "v1.2.8 の変更点\n・壁紙ダッシュボード（ウィジェット）が表示されなくなる問題を修正しました（見えることを優先し、不透明ウィンドウで表示します。周りの四角い枠は出ません）\n・「表示の重なり」の壁紙側は通常のウィンドウとして表示します（背面に沈んで見えなくなる方式をやめました）\n・診断情報はボタンを押すと必ず画面に表示され、そこからコピーできます\n・背景の透明度・透明（背景なし）は、壁紙が透ける表示にはなりません（表示の確実さを優先しました）\n・左メニューと右端を含むスクロールバーをアプリのデザインに合わせました",
+      "sha256": "2fbf462f8f1eb3523b27af50b506ab769fe61dceda69e598224d164baca747e8",
       "file": "VirtualKit-Stream-Folio-lite.exe",
-      "url": "https://github.com/arkseastudio/virtualkit-updates/releases/download/v1.2.7/VirtualKit-Stream-Folio-lite-update.zip",
-      "size": 6969280
+      "url": "https://github.com/arkseastudio/virtualkit-updates/releases/download/v1.2.8/VirtualKit-Stream-Folio-lite-update.zip",
+      "size": 6978503
     },
     "pro": {
-      "version": "1.2.7",
-      "notes": "v1.2.7 の変更点\n・壁紙ダッシュボードの周りに四角い枠が見える問題を修正しました\n・「透明（背景なし）」と「背景の透明度」が壁紙に透けて効くようになりました\n・壁紙ダッシュボードが常時前面で邪魔にならないよう、既定を壁紙側（通常のウィンドウの下）にし、設定で「常時前面」も選べるようにしました\n・アップデート確認の接続を速くしました（配信サーバーの応答が遅い経路を避けます）\n・スライダーのデザインがWindowsでも反映されるよう修正しました",
-      "sha256": "cf1a765cf6aacd564a8cbd7aa687910471e8c511815e74c8d1645afe43afd8d4",
+      "version": "1.2.8",
+      "notes": "v1.2.8 の変更点\n・壁紙ダッシュボード（ウィジェット）が表示されなくなる問題を修正しました（見えることを優先し、不透明ウィンドウで表示します。周りの四角い枠は出ません）\n・「表示の重なり」の壁紙側は通常のウィンドウとして表示します（背面に沈んで見えなくなる方式をやめました）\n・診断情報はボタンを押すと必ず画面に表示され、そこからコピーできます\n・背景の透明度・透明（背景なし）は、壁紙が透ける表示にはなりません（表示の確実さを優先しました）\n・左メニューと右端を含むスクロールバーをアプリのデザインに合わせました",
+      "sha256": "e4684c7b6c59dcdbf0a98c18d1cfef316aeea53bd20dbea301af6fef6d5d5983",
       "file": "VirtualKit-Stream-Folio-pro.exe",
-      "url": "https://github.com/arkseastudio/virtualkit-updates/releases/download/v1.2.7/VirtualKit-Stream-Folio-pro-update.zip.enc",
-      "size": 6970002,
+      "url": "https://github.com/arkseastudio/virtualkit-updates/releases/download/v1.2.8/VirtualKit-Stream-Folio-pro-update.zip.enc",
+      "size": 6979334,
       "encrypted": true,
-      "encSha256": "a3400fed06d84555c117c8f7aba7e5954fe813b86bf2e30782cefd1587fefe22"
+      "encSha256": "18baf7165b56c49be1e1642a024b6a92419df32ae53fb87fcce72102742c0ec3"
     }
   }
 }
