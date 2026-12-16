@@ -1,0 +1,24 @@
+{
+  "product": "VirtualKit: Stream Folio",
+  "channel": "stable",
+  "releases": {
+    "lite": {
+      "version": "1.2.7",
+      "notes": "v1.2.7 の変更点\n・壁紙ダッシュボードの周りに四角い枠が見える問題を修正しました\n・「透明（背景なし）」と「背景の透明度」が壁紙に透けて効くようになりました\n・壁紙ダッシュボードが常時前面で邪魔にならないよう、既定を壁紙側（通常のウィンドウの下）にし、設定で「常時前面」も選べるようにしました\n・アップデート確認の接続を速くしました（配信サーバーの応答が遅い経路を避けます）\n・スライダーのデザインがWindowsでも反映されるよう修正しました",
+      "sha256": "41c932f0c052f658d35d70b0051bef6fbaf612f8619203e1530db9c0535f19af",
+      "file": "VirtualKit-Stream-Folio-lite.exe",
+      "url": "https://github.com/arkseastudio/virtualkit-updates/releases/download/v1.2.7/VirtualKit-Stream-Folio-lite-update.zip",
+      "size": 6969280
+    },
+    "pro": {
+      "version": "1.2.7",
+      "notes": "v1.2.7 の変更点\n・壁紙ダッシュボードの周りに四角い枠が見える問題を修正しました\n・「透明（背景なし）」と「背景の透明度」が壁紙に透けて効くようになりました\n・壁紙ダッシュボードが常時前面で邪魔にならないよう、既定を壁紙側（通常のウィンドウの下）にし、設定で「常時前面」も選べるようにしました\n・アップデート確認の接続を速くしました（配信サーバーの応答が遅い経路を避けます）\n・スライダーのデザインがWindowsでも反映されるよう修正しました",
+      "sha256": "cf1a765cf6aacd564a8cbd7aa687910471e8c511815e74c8d1645afe43afd8d4",
+      "file": "VirtualKit-Stream-Folio-pro.exe",
+      "url": "https://github.com/arkseastudio/virtualkit-updates/releases/download/v1.2.7/VirtualKit-Stream-Folio-pro-update.zip.enc",
+      "size": 6970002,
+      "encrypted": true,
+      "encSha256": "a3400fed06d84555c117c8f7aba7e5954fe813b86bf2e30782cefd1587fefe22"
+    }
+  }
+}
