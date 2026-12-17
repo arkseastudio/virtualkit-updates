@@ -3,22 +3,22 @@
   "channel": "stable",
   "releases": {
     "lite": {
-      "version": "1.3.3",
-      "notes": "v1.3.3 の変更点\n・壁紙ウィジェット（通常／カレンダー表示）の文字が本体と違うフォントになっていたのを直し、本体と同じZen Maru Gothicで表示するようにしました\n・設定画面のウィジェットプレビューも同じフォントにそろえました",
-      "sha256": "be395c5d29e1e555082a5bfa1cd3e15f03d999fd917d7a691d3bcf85d134d68c",
+      "version": "1.3.4",
+      "notes": "v1.3.4 の変更点\n・メモ画面で、検索欄やメモカードの余白が窮屈だったのを直し、文字やボタンが枠にくっつかないようにしました\n・他の画面でも同じ窮屈さがないか点検し、一覧の行や設定の行などの余白を広げました",
+      "sha256": "4a029c58ccbf46857e22f9d0c892bb8d5c5095e1c62b1b4ee2dec8f69c06ac34",
       "file": "VirtualKit-Stream-Folio-lite.exe",
-      "url": "https://github.com/arkseastudio/virtualkit-updates/releases/download/v1.3.3/VirtualKit-Stream-Folio-lite-update.zip",
-      "size": 7043239
+      "url": "https://github.com/arkseastudio/virtualkit-updates/releases/download/v1.3.4/VirtualKit-Stream-Folio-lite-update.zip",
+      "size": 7043490
     },
     "pro": {
-      "version": "1.3.3",
-      "notes": "v1.3.3 の変更点\n・壁紙ウィジェット（通常／カレンダー表示）の文字が本体と違うフォントになっていたのを直し、本体と同じZen Maru Gothicで表示するようにしました\n・設定画面のウィジェットプレビューも同じフォントにそろえました",
-      "sha256": "ce8c797e6b0eaa4d42908215f3d0bf9012bf0d2623108574ffe47d01f23105d7",
+      "version": "1.3.4",
+      "notes": "v1.3.4 の変更点\n・メモ画面で、検索欄やメモカードの余白が窮屈だったのを直し、文字やボタンが枠にくっつかないようにしました\n・他の画面でも同じ窮屈さがないか点検し、一覧の行や設定の行などの余白を広げました",
+      "sha256": "321309591037f5636c395be320d70b44779f7c5570c5c11854118b58f12baf18",
       "file": "VirtualKit-Stream-Folio-pro.exe",
-      "url": "https://github.com/arkseastudio/virtualkit-updates/releases/download/v1.3.3/VirtualKit-Stream-Folio-pro-update.zip.enc",
-      "size": 7044211,
+      "url": "https://github.com/arkseastudio/virtualkit-updates/releases/download/v1.3.4/VirtualKit-Stream-Folio-pro-update.zip.enc",
+      "size": 7044299,
       "encrypted": true,
-      "encSha256": "31301ef3275665cbb801fee46399304dff66e4ea65bb38bbe502e37776a1e3f2"
+      "encSha256": "e224d5966370083f6157180bcda5e5b569a306ac4ef0754b1da9a871999b46f9"
     }
   }
 }
