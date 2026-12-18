@@ -4,21 +4,21 @@
   "releases": {
     "lite": {
       "version": "1.3.14",
-      "notes": "v1.3.14 の変更点\n・アプリの名称を「VF: Stream Folio」に変更しました（正式名称：VirtualField: Stream Folio、VFシリーズ）",
-      "sha256": "eef40794f547b510b72191f804355eed53c78f19e3ae4553327377ebbd432141",
+      "notes": "v1.3.14 の変更点\n・アプリの名称を「VF: Stream Folio」に変更しました（正式名称：VirtualField: Stream Folio）",
+      "sha256": "eb505c348cedfea2b4be843d90791362b0e3bb2bf157fdd8872735c47780c0c9",
       "file": "VirtualKit-Stream-Folio-lite.exe",
       "url": "https://github.com/arkseastudio/virtualkit-updates/releases/download/v1.3.14/VirtualKit-Stream-Folio-lite-update.zip",
-      "size": 7092200
+      "size": 7092234
     },
     "pro": {
       "version": "1.3.14",
-      "notes": "v1.3.14 の変更点\n・アプリの名称を「VF: Stream Folio」に変更しました（正式名称：VirtualField: Stream Folio、VFシリーズ）",
-      "sha256": "47628ed148c8260c87538180c9673d17824ec81d845dd13f9d51a37243a9a1b7",
+      "notes": "v1.3.14 の変更点\n・アプリの名称を「VF: Stream Folio」に変更しました（正式名称：VirtualField: Stream Folio）",
+      "sha256": "2285374102abf295e27b8bfaad6d23fa5742682fa7fe0c565120a71b31f60864",
       "file": "VirtualKit-Stream-Folio-pro.exe",
       "url": "https://github.com/arkseastudio/virtualkit-updates/releases/download/v1.3.14/VirtualKit-Stream-Folio-pro-update.zip.enc",
-      "size": 7093136,
+      "size": 7093102,
       "encrypted": true,
-      "encSha256": "e6259c8d5d99018315704ca1a8ed0cb5c31b122296beada2a453ed3e0cc58de2"
+      "encSha256": "b0b506cd2236ac2c330d78414100b422824cf440345602560fde583d7161ef77"
     }
   }
 }
