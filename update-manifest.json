@@ -3,22 +3,22 @@
   "channel": "stable",
   "releases": {
     "lite": {
-      "version": "1.3.11",
-      "notes": "v1.3.11 の変更点\n・フィードバックが送信できない問題を修正しました",
-      "sha256": "3015fef648352123a0e961eb04d0599d02cbd604c7222ad21bdc68ba9918cd2e",
+      "version": "1.3.12",
+      "notes": "v1.3.12 の変更点\n・フィードバック送信の安定性を改善しました",
+      "sha256": "eedc3c432089aa35a1305f5fb28ed36715fe9f31404b9957f7df5fc7463a1695",
       "file": "VirtualKit-Stream-Folio-lite.exe",
-      "url": "https://github.com/arkseastudio/virtualkit-updates/releases/download/v1.3.11/VirtualKit-Stream-Folio-lite-update.zip",
-      "size": 7086407
+      "url": "https://github.com/arkseastudio/virtualkit-updates/releases/download/v1.3.12/VirtualKit-Stream-Folio-lite-update.zip",
+      "size": 7086897
     },
     "pro": {
-      "version": "1.3.11",
-      "notes": "v1.3.11 の変更点\n・フィードバックが送信できない問題を修正しました",
-      "sha256": "af4bb7228e1d86b252a86239dd162e0b87fb007e513c7111ac1edadacc1a1904",
+      "version": "1.3.12",
+      "notes": "v1.3.12 の変更点\n・フィードバック送信の安定性を改善しました",
+      "sha256": "45606f6c7c9f2d06093fafe798b780c7fd379a3e62cdbd33bc59ed889164dd77",
       "file": "VirtualKit-Stream-Folio-pro.exe",
-      "url": "https://github.com/arkseastudio/virtualkit-updates/releases/download/v1.3.11/VirtualKit-Stream-Folio-pro-update.zip.enc",
-      "size": 7087336,
+      "url": "https://github.com/arkseastudio/virtualkit-updates/releases/download/v1.3.12/VirtualKit-Stream-Folio-pro-update.zip.enc",
+      "size": 7087786,
       "encrypted": true,
-      "encSha256": "e95e339e0e62e77df594bd1ebe87dab936e707a6a102817ed7899bf15b03ad8d"
+      "encSha256": "81d5af8bc798426801c93a92a917276fc07c92228dfc6a92e0f6941fb6e3725e"
     }
   }
 }
