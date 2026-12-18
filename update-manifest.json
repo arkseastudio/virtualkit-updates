@@ -3,22 +3,22 @@
   "channel": "stable",
   "releases": {
     "lite": {
-      "version": "1.3.5",
-      "notes": "v1.3.5 の変更点\n・ダッシュボードのカードや「これからの配信」の行にマウスを乗せると、押せることが分かるハイライトが付くようにしました。「これからの配信」の行を押すと配信予定の該当項目へ移動します\n・年間カレンダーから直接、配信予定を追加できるようにしました（日を選んで「＋ この日に配信予定を追加」、または日をダブルクリック）\n・ファンアート画面にX確認パネルを追加しました。ハッシュタグ検索をXで開いて確認し、投稿URLを貼るだけで記録へ取り込めます。X APIは有料で無料枠がないため、自動監視・自動通知は行いません\n・正式版向けに、実行ファイルの改ざん検知（配布時のハッシュとの照合）を組み込みました。ベータ版では無効です",
-      "sha256": "040640793d271ea853ab454f10b5171d65c641ea17b784076dcd591e70ef2874",
+      "version": "1.3.7",
+      "notes": "v1.3.7 の変更点\n・表示を整理しました",
+      "sha256": "cab0ea144fed53c70f596e58f56f4855afaafd01e2e5279f21056afd62c7207c",
       "file": "VirtualKit-Stream-Folio-lite.exe",
-      "url": "https://github.com/arkseastudio/virtualkit-updates/releases/download/v1.3.5/VirtualKit-Stream-Folio-lite-update.zip",
-      "size": 7055637
+      "url": "https://github.com/arkseastudio/virtualkit-updates/releases/download/v1.3.7/VirtualKit-Stream-Folio-lite-update.zip",
+      "size": 7050090
     },
     "pro": {
-      "version": "1.3.5",
-      "notes": "v1.3.5 の変更点\n・ダッシュボードのカードや「これからの配信」の行にマウスを乗せると、押せることが分かるハイライトが付くようにしました。「これからの配信」の行を押すと配信予定の該当項目へ移動します\n・年間カレンダーから直接、配信予定を追加できるようにしました（日を選んで「＋ この日に配信予定を追加」、または日をダブルクリック）\n・ファンアート画面にX確認パネルを追加しました。ハッシュタグ検索をXで開いて確認し、投稿URLを貼るだけで記録へ取り込めます。X APIは有料で無料枠がないため、自動監視・自動通知は行いません\n・正式版向けに、実行ファイルの改ざん検知（配布時のハッシュとの照合）を組み込みました。ベータ版では無効です",
-      "sha256": "3c78cfd93db5a6dac209fbc5e1a8459ffadd1eee75f532c78e1ba4768f260e38",
+      "version": "1.3.7",
+      "notes": "v1.3.7 の変更点\n・表示を整理しました",
+      "sha256": "45ca775851548fe9f7ff0e7b23645efb57e5dc124d6e652b968a7dcc97ab6199",
       "file": "VirtualKit-Stream-Folio-pro.exe",
-      "url": "https://github.com/arkseastudio/virtualkit-updates/releases/download/v1.3.5/VirtualKit-Stream-Folio-pro-update.zip.enc",
-      "size": 7056689,
+      "url": "https://github.com/arkseastudio/virtualkit-updates/releases/download/v1.3.7/VirtualKit-Stream-Folio-pro-update.zip.enc",
+      "size": 7050936,
       "encrypted": true,
-      "encSha256": "7b38c4fa3f3ff326d209b9abf45643c1b3e614833337e580a09e01151c75e8db"
+      "encSha256": "872ed799d2304b5d37e759e90ebf02930b610575cd893220e46b28a965265db1"
     }
   }
 }
