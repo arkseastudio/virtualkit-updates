@@ -3,22 +3,22 @@
   "channel": "stable",
   "releases": {
     "lite": {
-      "version": "1.3.8",
-      "notes": "v1.3.8 の変更点\n・全体検索を追加しました。左メニュー上の検索欄から、配信予定・コラボ・切り抜き・歌枠・特典・ファンアート・記念日・企画・OBSメモ・メモを横断検索でき、結果を押すと該当する画面・項目へ移動します（Lite版は配信予定のみ）\n・ファンアート項目に画像を入れられるようになりました。一覧・詳細で表示され、押すと大きく見られます。画像はJSONバックアップには含まれません\n・配信予定から週間スケジュールをPNG画像として保存できるようになりました\n・録音動画を追加しました。マイクで録音し、背景画像・波形・字幕付きの短い動画（縦型・正方形・横型）へ書き出せます。配置はドラッグ、デザインはプリセットとテーマカラーで選べます",
-      "sha256": "dd0624053a4bbdeb3e08453b5a662a17275ff575259fc0b4f91c1a88a188f3df",
+      "version": "1.3.9",
+      "notes": "v1.3.9 の変更点\n・録音動画でマイクが有効化できない問題を直しました。マイクの許可はアプリ内の確認画面で聞く形になり、許可は保存されるので次回からは確認が出ません（録音動画の画面で取り消せます）\n・マイクを使えないときの表示を、原因に合わせて分かりやすくしました\n・録音動画の配置ドラッグに整列ガイドを追加しました。中央・端・他の要素に合わせるとガイド線が出て吸着します",
+      "sha256": "74e8b7233aa57a8bd106129bbbfef808c1494a76846517644487f8d0085261ad",
       "file": "VirtualKit-Stream-Folio-lite.exe",
-      "url": "https://github.com/arkseastudio/virtualkit-updates/releases/download/v1.3.8/VirtualKit-Stream-Folio-lite-update.zip",
-      "size": 7074752
+      "url": "https://github.com/arkseastudio/virtualkit-updates/releases/download/v1.3.9/VirtualKit-Stream-Folio-lite-update.zip",
+      "size": 7080020
     },
     "pro": {
-      "version": "1.3.8",
-      "notes": "v1.3.8 の変更点\n・全体検索を追加しました。左メニュー上の検索欄から、配信予定・コラボ・切り抜き・歌枠・特典・ファンアート・記念日・企画・OBSメモ・メモを横断検索でき、結果を押すと該当する画面・項目へ移動します（Lite版は配信予定のみ）\n・ファンアート項目に画像を入れられるようになりました。一覧・詳細で表示され、押すと大きく見られます。画像はJSONバックアップには含まれません\n・配信予定から週間スケジュールをPNG画像として保存できるようになりました\n・録音動画を追加しました。マイクで録音し、背景画像・波形・字幕付きの短い動画（縦型・正方形・横型）へ書き出せます。配置はドラッグ、デザインはプリセットとテーマカラーで選べます",
-      "sha256": "68a7ce6e3827cace6931a94eb52a29c0c93b44162059168903d3c1674caebeb6",
+      "version": "1.3.9",
+      "notes": "v1.3.9 の変更点\n・録音動画でマイクが有効化できない問題を直しました。マイクの許可はアプリ内の確認画面で聞く形になり、許可は保存されるので次回からは確認が出ません（録音動画の画面で取り消せます）\n・マイクを使えないときの表示を、原因に合わせて分かりやすくしました\n・録音動画の配置ドラッグに整列ガイドを追加しました。中央・端・他の要素に合わせるとガイド線が出て吸着します",
+      "sha256": "261104848293f1e2de6ddff4343fa7ddab9e89a8deec1af4e9fa0716b467be42",
       "file": "VirtualKit-Stream-Folio-pro.exe",
-      "url": "https://github.com/arkseastudio/virtualkit-updates/releases/download/v1.3.8/VirtualKit-Stream-Folio-pro-update.zip.enc",
-      "size": 7075939,
+      "url": "https://github.com/arkseastudio/virtualkit-updates/releases/download/v1.3.9/VirtualKit-Stream-Folio-pro-update.zip.enc",
+      "size": 7081377,
       "encrypted": true,
-      "encSha256": "734343565520e6286b7796ff29112dddd70bce3c5fa23f02eafff07269fc11bf"
+      "encSha256": "d99334aae5c2be1395f9c429c419e767874769ba5db29cfd9d7feebdae17c697"
     }
   }
 }
